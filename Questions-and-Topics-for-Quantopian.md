@@ -9,3 +9,7 @@ _Differences between our wishes and Quantopian's:_
 _Goals_
 * find where we overlap and where we don't
 * divide the work in a meaningful way
+
+_Misc_
+* what is qexec?
+* optimization development
